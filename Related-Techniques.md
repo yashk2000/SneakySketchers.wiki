@@ -7,4 +7,4 @@ This method iteratively searches for the best fitting patches to fill in the hol
 ## Image Inpainting using Deep learning models
 Deep neural networks learn semantic priors and meaningful hidden representations in an end-to-end fashion. Then using convolutional neural networks, they replace the holes with a fixed value. Hence, there is a dependence on the initial hole values As a result, there is a lack of texture in the hole regions, obvious color contrasts, or artificial edge responses surrounding the hole. To these visual artifacts, these approaches use computationally expensive post-processing. These approaches also focus on rectangular-shaped holes that are often assumed to be center in the image. Rectangular holes limit the utility of these models and there are high chances of overfitting as well. 
 
-<imag src="https://i.ibb.co/zVmdJ3C/rp-pc.jpg" align="center">
+<imag src="https://i.ibb.co/zVmdJ3C/rp-pc.jpg" align="center" />
